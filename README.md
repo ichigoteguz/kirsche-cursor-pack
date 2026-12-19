@@ -9,6 +9,12 @@ Developed with OpenAI Codex.
 
 ![Animated preview of all 15 cursor roles](./docs/preview.gif)
 
+## Summer Edition
+
+[Download Summer v1.0](./docs/Kirsche-Verstahl-Summer-Cursors-v1.0.zip?raw=true) · [Preview Summer on the project page](https://ichigoteguz.github.io/kirsche-cursor-pack/#summer)
+
+The Summer pack has the same 15 roles with Kir’s fruit sunhat and icy cube. It installs alongside the original as **Kirsche Verstahl Summer (Animated)** and **Kirsche Verstahl Summer (Static)**.
+
 ## Quick setup
 
 1. Extract the ZIP.

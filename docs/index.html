@@ -28,7 +28,7 @@
 <p class="kicker">Unofficial fan project · v0.6</p>
 <h1>Kirsche Verstahl<br>Cursor Pack</h1>
 <p class="muted">15 pixel-art cursors for Windows. Kir takes the pointer; the cube takes resize duty.</p>
-<div class="links"><a class="download" href="./Kirsche-Verstahl-Cursors-v0.6.zip" download>Download for Windows</a><a href="#install">Install instructions</a></div>
+<div class="links"><a class="download" href="./Kirsche-Verstahl-Cursors-v0.6.zip" download>Download for Windows</a><a href="#install">Install instructions</a><a href="#summer">Summer edition</a></div>
 </header>
 <figure class="card" aria-labelledby="preview-title">
 <h2 id="preview-title">See the full set</h2>
@@ -40,12 +40,21 @@
 <ol><li>Extract the entire ZIP.</li><li>Right-click <code>Install.inf</code> and choose <strong>Install</strong>. On Windows 11, look under <strong>Show more options</strong> if needed.</li><li>Press <strong>Win + R</strong>, enter <code>main.cpl</code>, and open <strong>Pointers</strong>.</li><li>Choose <strong>Kirsche Verstahl (Animated)</strong> or <strong>Kirsche Verstahl (Static)</strong> and click <strong>Apply</strong>.</li></ol>
 <p class="muted">To revert, switch to your previous scheme or Windows Default.</p></section>
 <section class="card"><h2>What’s inside</h2><ul><li>15 animated <code>.ani</code> cursors and matching static <code>.cur</code> files.</li><li>A Windows INF installer and a manual setup option.</li><li>The looping preview and a still reference sheet.</li></ul><p class="muted">The installer adds the schemes without switching your active pointer.</p></section>
-</div></main>
+</div>
+<section class="card" id="summer" aria-labelledby="summer-title">
+<h2 id="summer-title">Summer Edition · v1.0</h2>
+<p>Kir’s pineapple-and-flower sunhat and an icy blue cube, across the same 15 Windows cursor roles.</p>
+<p class="muted">Installs alongside the original. In Pointers, choose Kirsche Verstahl Summer (Animated) or Kirsche Verstahl Summer (Static).</p>
+<div class="links"><a class="download" href="./Kirsche-Verstahl-Summer-Cursors-v1.0.zip" download>Download Summer for Windows</a></div>
+<figure style="margin:18px 0 0"><img class="preview" id="summer-preview" src="./summer-preview.png" width="980" height="633" loading="lazy" alt="All 15 Summer cursors showing Kirsche’s fruit hat and the blue-and-white cube."><figcaption class="muted"><button type="button" id="summer-toggle" aria-pressed="false">Play Summer preview</button></figcaption></figure>
+</section></main>
 <footer>Unofficial fan art. Not affiliated with or endorsed by <a href="https://www.twitch.tv/kirsche">Kirsche Verstahl</a>. Character and model rights remain with their respective owners.
 <p>Developed with OpenAI Codex.</p></footer>
 <script>
 const preview=document.querySelector('#preview'), toggle=document.querySelector('#toggle');
 let playing=false;
 toggle.addEventListener('click',()=>{playing=!playing;preview.src=playing?'./preview.gif':'./preview.png';toggle.textContent=playing?'Pause preview':'Play preview';toggle.setAttribute('aria-pressed',String(playing));});
+const sp=document.querySelector('#summer-preview'), sb=document.querySelector('#summer-toggle');
+sb.addEventListener('click',()=>{const play=sb.getAttribute('aria-pressed')!=='true';sp.src=play?'./summer-preview.gif':'./summer-preview.png';sb.textContent=play?'Pause Summer preview':'Play Summer preview';sb.setAttribute('aria-pressed',String(play));});
 </script>
 </body></html>

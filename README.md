@@ -2,6 +2,8 @@
 
 Unofficial fan-made pixel cursors for Windows 11. The pack includes 15 animated cursors, 15 static alternatives, an INF installer, and both still and animated previews.
 
+Developed with OpenAI Codex.
+
 - [Download the v0.6 Windows ZIP](./docs/Kirsche-Verstahl-Cursors-v0.6.zip?raw=true)
 - [Project page and setup guide](https://ichigoteguz.github.io/kirsche-cursor-pack/)
 

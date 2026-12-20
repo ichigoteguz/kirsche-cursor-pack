@@ -10,13 +10,13 @@
 <meta property="og:url" content="https://ichigoteguz.github.io/kirsche-cursor-pack/">
 <meta property="og:title" content="Kirsche Verstahl Cursor Pack">
 <meta property="og:description" content="Dirndl and Summer cursor packs for Windows 11, each with 15 animated cursors and matching static versions.">
-<meta property="og:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-preview.png">
+<meta property="og:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-dirndl-preview.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Working, Busy, and Help cursors featuring Kirsche Verstahl’s Dirndl outfit.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-preview.png">
+<meta name="twitter:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-dirndl-preview.png">
 <meta name="theme-color" content="#a5e7fb">
 <style>
 :root{color-scheme:dark;--bg:#201a2b;--ink:#fff5ff;--muted:#d2bfdc;--line:#53435f;--panel:#30253f;--ice:#a5e7fb}
@@ -32,8 +32,8 @@
 </header>
 <figure class="card" id="dirndl" aria-labelledby="preview-title">
 <h2 id="preview-title">Dirndl Edition · v0.6</h2>
-<img class="preview" id="preview" src="./preview.png" width="980" height="633" alt="All 15 cursor roles, including Kir, her keyboard and browser tabs, cyan halos, and the cube for resizing.">
-<figcaption class="muted"><button type="button" id="toggle" aria-pressed="false">Play preview</button>32 × 32 pixels on light and dark, plus enlarged details.</figcaption>
+<img class="preview" id="preview" src="./preview.png" width="980" height="633" alt="All 15 Dirndl Edition cursors, including Kir, her keyboard and browser tabs, cyan halos, and the cube for resizing.">
+<figcaption class="muted"><button type="button" id="toggle" aria-pressed="false">Play Dirndl preview</button>32 × 32 pixels on light and dark, plus enlarged details.</figcaption>
 </figure>
 <div class="columns">
 <section class="card" id="install"><h2>Install on Windows 11</h2>
@@ -53,7 +53,7 @@
 <script>
 const preview=document.querySelector('#preview'), toggle=document.querySelector('#toggle');
 let playing=false;
-toggle.addEventListener('click',()=>{playing=!playing;preview.src=playing?'./preview.gif':'./preview.png';toggle.textContent=playing?'Pause preview':'Play preview';toggle.setAttribute('aria-pressed',String(playing));});
+toggle.addEventListener('click',()=>{playing=!playing;preview.src=playing?'./preview.gif':'./preview.png';toggle.textContent=playing?'Pause Dirndl preview':'Play Dirndl preview';toggle.setAttribute('aria-pressed',String(playing));});
 const sp=document.querySelector('#summer-preview'), sb=document.querySelector('#summer-toggle');
 sb.addEventListener('click',()=>{const play=sb.getAttribute('aria-pressed')!=='true';sp.src=play?'./summer-v1.1-preview.gif':'./summer-v1.1-preview.png';sb.textContent=play?'Pause Summer preview':'Play Summer preview';sb.setAttribute('aria-pressed',String(play));});
 </script>

@@ -4,6 +4,8 @@ Unofficial fan-made pixel cursors for Windows 11. The pack includes 15 animated 
 
 Developed with OpenAI Codex.
 
+## Dirndl Edition
+
 - [Download Dirndl v0.6](./docs/Kirsche-Verstahl-Dirndl-Cursors-v0.6.zip?raw=true)
 - [Project page and setup guide](https://ichigoteguz.github.io/kirsche-cursor-pack/)
 
@@ -14,6 +16,8 @@ Developed with OpenAI Codex.
 [Download Summer v1.1](./docs/Kirsche-Verstahl-Summer-Cursors-v1.1.zip?raw=true) · [Preview Summer on the project page](https://ichigoteguz.github.io/kirsche-cursor-pack/#summer)
 
 The Summer pack has the same 15 roles with Kir’s fruit sunhat and icy cube. It installs alongside Dirndl as **Kirsche Verstahl Summer (Animated)** and **Kirsche Verstahl Summer (Static)**.
+
+![Animated preview of all 15 Summer Edition cursors](./docs/summer-v1.1-preview.gif)
 
 ## Quick setup
 

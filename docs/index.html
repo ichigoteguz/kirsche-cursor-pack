@@ -9,14 +9,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ichigoteguz.github.io/kirsche-cursor-pack/">
 <meta property="og:title" content="Kirsche Verstahl Cursor Pack">
-<meta property="og:description" content="Dirndl and Summer cursor packs for Windows 11, each with 15 animated cursors and matching static versions.">
-<meta property="og:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-dirndl-preview.png">
+<meta property="og:description" content="Dirndl, Summer, and Original cursor packs for Windows 11, each with 15 animated cursors and matching static versions.">
+<meta property="og:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-editions-preview.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Working, Busy, and Help cursors featuring Kirsche Verstahl’s Dirndl outfit.">
+<meta property="og:image:alt" content="Working, Busy, and Help cursors from the Dirndl, Summer, and Original editions.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-dirndl-preview.png">
+<meta name="twitter:image" content="https://ichigoteguz.github.io/kirsche-cursor-pack/discord-editions-preview.png">
 <meta name="theme-color" content="#a5e7fb">
 <style>
 :root{color-scheme:dark;--bg:#201a2b;--ink:#fff5ff;--muted:#d2bfdc;--line:#53435f;--panel:#30253f;--ice:#a5e7fb}
@@ -27,8 +27,8 @@
 <header>
 <p class="kicker">Unofficial fan project</p>
 <h1>Kirsche Verstahl<br>Cursor Pack</h1>
-<p class="muted">Animated pixel-art cursors for Windows 11. Choose between Kir’s Dirndl and Summer outfits.</p>
-<div class="links"><a class="download" href="./Kirsche-Verstahl-Dirndl-Cursors-v0.6.zip" download>Download Dirndl for Windows</a><a href="#install">Install instructions</a><a href="#summer">Summer edition</a></div>
+<p class="muted">Animated pixel-art cursors for Windows 11. Choose Kir’s Dirndl, Summer, or Original outfit.</p>
+<div class="links"><a class="download" href="./Kirsche-Verstahl-Dirndl-Cursors-v0.6.zip" download>Download Dirndl for Windows</a><a href="#install">Install instructions</a><a href="#summer">Summer edition</a><a href="#original">Original edition</a></div>
 </header>
 <figure class="card" id="dirndl" aria-labelledby="preview-title">
 <h2 id="preview-title">Dirndl Edition · v0.6</h2>
@@ -47,6 +47,13 @@
 <p class="muted">Installs alongside the original. In Pointers, choose Kirsche Verstahl Summer (Animated) or Kirsche Verstahl Summer (Static).</p>
 <div class="links"><a class="download" href="./Kirsche-Verstahl-Summer-Cursors-v1.1.zip" download>Download Summer for Windows</a></div>
 <figure style="margin:18px 0 0"><img class="preview" id="summer-preview" src="./summer-v1.1-preview.png" width="980" height="633" loading="lazy" alt="All 15 Summer cursors showing Kirsche’s fruit hat and the blue-and-white cube."><figcaption class="muted"><button type="button" id="summer-toggle" aria-pressed="false">Play Summer preview</button></figcaption></figure>
+</section>
+<section class="card" id="original" aria-labelledby="original-title">
+<h2 id="original-title">Original Edition · v1.0</h2>
+<p>Kir’s blue-and-white dress, cherry ties, silver curls, and cyan halo. Link Select uses her outlined white glove; the icy cube handles resizing and Move.</p>
+<p class="muted">Installs alongside Dirndl and Summer. In Pointers, choose Kirsche Verstahl Original (Animated) or Kirsche Verstahl Original (Static).</p>
+<div class="links"><a class="download" href="./Kirsche-Verstahl-Original-Cursors-v1.0.zip" download>Download Original for Windows</a></div>
+<figure style="margin:18px 0 0"><img class="preview" id="original-preview" src="./original-v1.0-preview.png" width="980" height="633" loading="lazy" alt="All 15 Original Edition cursors, with Kir’s cherry ties and blue-and-white dress, outlined white glove, and icy cube."><figcaption class="muted"><button type="button" id="original-toggle" aria-pressed="false">Play Original preview</button>32 × 32 pixels on light and dark, plus enlarged details.</figcaption></figure>
 </section></main>
 <footer>Unofficial fan art. Not affiliated with or endorsed by <a href="https://www.twitch.tv/kirsche">Kirsche Verstahl</a>. Character and model rights remain with their respective owners.
 <p>Developed with OpenAI Codex.</p></footer>
@@ -56,5 +63,7 @@ let playing=false;
 toggle.addEventListener('click',()=>{playing=!playing;preview.src=playing?'./preview.gif':'./preview.png';toggle.textContent=playing?'Pause Dirndl preview':'Play Dirndl preview';toggle.setAttribute('aria-pressed',String(playing));});
 const sp=document.querySelector('#summer-preview'), sb=document.querySelector('#summer-toggle');
 sb.addEventListener('click',()=>{const play=sb.getAttribute('aria-pressed')!=='true';sp.src=play?'./summer-v1.1-preview.gif':'./summer-v1.1-preview.png';sb.textContent=play?'Pause Summer preview':'Play Summer preview';sb.setAttribute('aria-pressed',String(play));});
+const op=document.querySelector('#original-preview'), ob=document.querySelector('#original-toggle');
+ob.addEventListener('click',()=>{const play=ob.getAttribute('aria-pressed')!=='true';op.src=play?'./original-v1.0-preview.gif':'./original-v1.0-preview.png';ob.textContent=play?'Pause Original preview':'Play Original preview';ob.setAttribute('aria-pressed',String(play));});
 </script>
 </body></html>

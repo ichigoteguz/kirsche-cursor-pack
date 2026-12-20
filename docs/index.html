@@ -42,11 +42,11 @@
 <section class="card"><h2>What’s inside</h2><ul><li>15 animated <code>.ani</code> cursors and matching static <code>.cur</code> files.</li><li>A Windows INF installer and a manual setup option.</li><li>The looping preview and a still reference sheet.</li></ul><p class="muted">The installer adds the schemes without switching your active pointer. Previously installed copies may still appear without “Dirndl” in the name.</p></section>
 </div>
 <section class="card" id="summer" aria-labelledby="summer-title">
-<h2 id="summer-title">Summer Edition · v1.0</h2>
-<p>Kir’s pineapple-and-flower sunhat and an icy blue cube, across the same 15 Windows cursor roles.</p>
+<h2 id="summer-title">Summer Edition · v1.1</h2>
+<p>Kir’s pineapple-and-flower sunhat and an icy blue cube, across the same 15 Windows cursor roles. v1.1 gives Link Select the summer outfit’s blue-to-white ombré nail.</p>
 <p class="muted">Installs alongside the original. In Pointers, choose Kirsche Verstahl Summer (Animated) or Kirsche Verstahl Summer (Static).</p>
-<div class="links"><a class="download" href="./Kirsche-Verstahl-Summer-Cursors-v1.0.zip" download>Download Summer for Windows</a></div>
-<figure style="margin:18px 0 0"><img class="preview" id="summer-preview" src="./summer-preview.png" width="980" height="633" loading="lazy" alt="All 15 Summer cursors showing Kirsche’s fruit hat and the blue-and-white cube."><figcaption class="muted"><button type="button" id="summer-toggle" aria-pressed="false">Play Summer preview</button></figcaption></figure>
+<div class="links"><a class="download" href="./Kirsche-Verstahl-Summer-Cursors-v1.1.zip" download>Download Summer for Windows</a></div>
+<figure style="margin:18px 0 0"><img class="preview" id="summer-preview" src="./summer-v1.1-preview.png" width="980" height="633" loading="lazy" alt="All 15 Summer cursors showing Kirsche’s fruit hat and the blue-and-white cube."><figcaption class="muted"><button type="button" id="summer-toggle" aria-pressed="false">Play Summer preview</button></figcaption></figure>
 </section></main>
 <footer>Unofficial fan art. Not affiliated with or endorsed by <a href="https://www.twitch.tv/kirsche">Kirsche Verstahl</a>. Character and model rights remain with their respective owners.
 <p>Developed with OpenAI Codex.</p></footer>
@@ -55,6 +55,6 @@ const preview=document.querySelector('#preview'), toggle=document.querySelector(
 let playing=false;
 toggle.addEventListener('click',()=>{playing=!playing;preview.src=playing?'./preview.gif':'./preview.png';toggle.textContent=playing?'Pause preview':'Play preview';toggle.setAttribute('aria-pressed',String(playing));});
 const sp=document.querySelector('#summer-preview'), sb=document.querySelector('#summer-toggle');
-sb.addEventListener('click',()=>{const play=sb.getAttribute('aria-pressed')!=='true';sp.src=play?'./summer-preview.gif':'./summer-preview.png';sb.textContent=play?'Pause Summer preview':'Play Summer preview';sb.setAttribute('aria-pressed',String(play));});
+sb.addEventListener('click',()=>{const play=sb.getAttribute('aria-pressed')!=='true';sp.src=play?'./summer-v1.1-preview.gif':'./summer-v1.1-preview.png';sb.textContent=play?'Pause Summer preview':'Play Summer preview';sb.setAttribute('aria-pressed',String(play));});
 </script>
 </body></html>
